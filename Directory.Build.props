@@ -1,0 +1,8 @@
+<Project>
+  <PropertyGroup>
+    <!-- Turned off years ago when the warnings got noisy. -->
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <Company>Zoo</Company>
+  </PropertyGroup>
+</Project>
