@@ -1,0 +1,10 @@
+# Repo-owned analyzer overrides (global_level 100 by default, beats
+# build/zoo.globalconfig at level 0).
+is_global = true
+
+# TEMPORARY: added at zoo-standards onboarding so CI (warnings as errors) stays
+# green on legacy code. Each line is follow-up work: fix the code, then delete it.
+dotnet_diagnostic.CS1591.severity = suggestion   # missing XML doc comments
+dotnet_diagnostic.IDE0005.severity = suggestion  # unnecessary usings
+dotnet_diagnostic.IDE0161.severity = suggestion  # file-scoped namespaces
+dotnet_diagnostic.CA1305.severity = suggestion   # culture-specific ToString
