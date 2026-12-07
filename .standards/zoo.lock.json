@@ -1,0 +1,25 @@
+{
+  "files": {
+    ".editorconfig": {
+      "sha256": "0c5e8fa600fe5c1330ce30386192fd37202b8dc264eecd98d76804fbf0355b7a",
+      "strategy": "concat"
+    },
+    ".github/instructions/zoo-base.instructions.md": {
+      "sha256": "ade8e013cd52a52a2f949382bd29d08d813c1a7509c01865e46c90b5447ae6e2",
+      "strategy": "managed"
+    },
+    ".github/instructions/zoo-dotnet.instructions.md": {
+      "sha256": "3d5f6d0c6967763bf723808420b7de15c08f872e818d063d46fa636706cfc9ea",
+      "strategy": "managed"
+    },
+    "build/zoo.globalconfig": {
+      "sha256": "ecce84d6252fc207be047ef4508f9e8f9fe2db280962c2e8315ba2fe139e41e8",
+      "strategy": "managed"
+    },
+    "build/zoo.props": {
+      "sha256": "db09f5518bfd2a583c0b42e9a7e483644def7c9c999130ac8de7197cc7fbee2f",
+      "strategy": "managed"
+    }
+  },
+  "standards_version": "1.0.1"
+}

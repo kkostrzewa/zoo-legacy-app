@@ -1,4 +1,5 @@
 <Project>
+  <Import Project="$(MSBuildThisFileDirectory)build/zoo.props" />
   <PropertyGroup>
     <!-- Turned off years ago when the warnings got noisy. -->
     <Nullable>disable</Nullable>
